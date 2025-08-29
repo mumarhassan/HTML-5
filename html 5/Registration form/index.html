@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+    <style>
+        body {
+            background-color: antiquewhite;
+        }
+    </style>
+</head>
+
+<body>
+    <p>
+
+        <center>
+            <h2><strong> STUDENT REGISTRATION FORM</strong></h2>
+        </center>
+
+    </p>
+    <label for="Registration form"></label>
+    <fieldset>
+        <legend>Registration Form </legend>
+        <br>
+        <form>
+            <div>
+                <b> First Name:
+                </b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <input type="text" name="first name " maxlength="30"  required>
+
+
+            </div>
+            <p>
+                <b>Last Name: </b>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <input type="text" name="last name" maxlength="30"  required>
+            </p>
+            <div>
+                <b>Date OF Birth:</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <input type="date" name="date of Birth" size="20" required>
+            </div>
+            <br>
+            <div>
+                <b>Email Id:</b>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <input type="email" name="email" required>
+            </div>.
+            <br>
+            <div>
+                <b>Mobile No:</b>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <input type="number" name="number" maxlength="11" required>
+
+            </div>
+            <br>
+            <div>
+                <b>Gender:</b>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input
+                    type="radio" name="gender" value="Male" checked  required> Male
+                <input type="radio" name="gender" value="Female"  required> Female
+                <input type="radio" name="gender" value="custom" required> Custom
+                <br><br>
+
+
+            </div>
+
+            <div><b>Address:</div>
+            </b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <textarea name="comments" cols="20" rows="4" required></textarea>
+            <br><br>
+            <div>
+                <b>City:</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <input type="text" name="city" maxlength="30"  required>
+            </div>
+            <br>
+            <div>
+                <b>Pin Code:</b>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <input type="number" name="Pin" maxlength="6" required>
+            </div>
+            <br>
+            <div>
+                <b>State:</b>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <input type="text" name="State" maxlength="30"  required>
+            </div>
+            <br>
+            <div>
+                <b>Country:</b>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <select name="country" size="1" required>
+                    <option value="" selected>--- Select Your Country ---</option>
+                    <option value="Pakistan">Pakistan</option>
+                    <option value="Australia">Australia</option>
+                    <option value="Turkey">Turkey</option>
+                    <option value="Saudia Arabia">Saudia Arabia</option>
+                    <option value="Canada">Canada</option>
+                    <option value="China">China</option>
+
+                </select>
+            </div>
+            <br>
+            <div>
+                <b>
+                    Hobbies:
+                </b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <input type="checkbox" name="hobbies" value="drawing">Drawing
+                <input type="checkbox" name="hobbies" value="Singing">Singing
+                <input type="checkbox" name="hobbies" value="Dancing">Dancing
+                <input type="checkbox" name="hobbies" value="Sketching">Sketching
+            </div>
+            <p>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                Others <input type="checkbox" name="hobbies"><input type="text" name="Others"
+                    maxlength="30" size="15">
+            </p>
+            <div>
+                <b>
+                    Qualification:
+                </b>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SI.NO &nbsp;&nbsp;Examination
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Board
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Percentage
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Year
+                Of Passing
+            </div>
+            <ol>
+                <li>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Class
+                    x &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="text"
+                        name="Class x" size="15" maxlength="10" required>&nbsp;&nbsp;<input type="number text"
+                        name="class x" size="15" maxlength="10" required>&nbsp;&nbsp;<input type="number" name="class x"
+                        size="15" maxlength="10" required>
+                </li>
+                <br>
+                <li>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Class
+                    xii &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="text" name="Class x"
+                        size="15" maxlength="10" required>&nbsp;&nbsp;<input type="number text" name="class x" size="15"
+                        maxlength="10" required>&nbsp;&nbsp;<input type="number" name="class x" size="15" maxlength="10"
+                        required>
+                </li>
+                <br>
+                <li>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Graduation
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="text" name="Class x" size="15" maxlength="10"
+                        required>&nbsp;&nbsp;<input type="number text" name="class x" size="15" maxlength="10"
+                        required>&nbsp;&nbsp;<input type="number" name="class x" size="15" maxlength="10" required>
+                </li>
+                <br>
+                <li>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Master
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="text"
+                        name="Class x" size="15" maxlength="10" required>&nbsp;&nbsp;<input type="number text"
+                        name="class x" size="15" maxlength="10" required>&nbsp;&nbsp;<input type="number" name="class x"
+                        size="15" maxlength="10" required>
+                </li>
+            </ol>
+            <br>
+            <div>
+                <b>Courses Applied </b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" name="courses" value="BCA"required/>BCA 
+                <input type="radio" name="courses" value="B.Com" required/> B.Com
+                <input type="radio" name="courses" value="B.Sc" required> B.Sc
+                <input type="radio" name="courses" value="B.A"  required/>B.A
+                    <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>For:</b>
+                </b>
+                <br>
+                <br>
+                <center><input type="submit" name="Submit" value="Submit" required>&nbsp;<input type="reset" name="reset" value="Reset"></center>
+                
+            </div>
+<br><br><br>
+
+
+
+
+
+
+
+
+
+        </form>
+        </label>
+    </fieldset>
+
+
+
+
+
+
+</body>
+
+</html>
